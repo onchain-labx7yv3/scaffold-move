@@ -1,4 +1,4 @@
-import { DAPP_ADDRESS, APTOS_FAUCET_URL, APTOS_NODE_URL, MODULE_URL } from '../config/constants';
+import { DAPP_NAME, DAPP_ADDRESS, APTOS_FAUCET_URL, APTOS_NODE_URL, MODULE_URL } from '../config/constants';
 import { useWallet } from '@manahippo/aptos-wallet-adapter';
 import { MoveResource } from '@martiandao/aptos-web3-bip44.js/dist/generated';
 import { useState, useEffect } from 'react';
@@ -249,7 +249,7 @@ export default function Home() {
       <p>
         <b>Module Path: </b>
         <a target="_blank" href={MODULE_URL} className="underline">
-          {DAPP_ADDRESS}::service_aggregator
+          {DAPP_ADDRESS}::{DAPP_NAME}
         </a>
       </p>
 
